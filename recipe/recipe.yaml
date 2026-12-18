@@ -1,5 +1,5 @@
 context:
-  version: "4.3.0"
+  version: "5.0.0"
 
 package:
   name: tshy
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/tshy/-/tshy-${{ version }}.tgz
-  sha256: c4c9fd327f5475d0d3387cbf298505684bb1ceef14b7b1468601881398a80366
+  sha256: 7af9af368f532ba5cbba14c0bc39c85c7cac7431b0ac0e5bf1160c6979b4cb00
 
 build:
   number: 0
